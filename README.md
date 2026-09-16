@@ -92,5 +92,4 @@ Open the notebook and run all cells top to bottom. This dataset is small (1,189 
 - [x] Statistical clusters translated into human business personas
 - [x] Final segmented dataset exported as a deliverable
 
----
-**DecodeLabs | Batch 2026**
+
